@@ -69,34 +69,34 @@ public class ContactListTester {
         System.out.println("Remove Ayla (expected true): " + two.remove("Ayla"));
         System.out.println("Expected []: " + two);
 
-        // System.out.println();
-        // System.out.println("=== remove(ArrayList<String> names) ===");
-        // ContactList three = new ContactList();
-        // three.add("Alice");
-        // three.add("Bob");
-        // three.add("Charlie");
-        // ArrayList<String> gone = new ArrayList<String>();
-        // gone.add("Bob");
-        // gone.add("Fred");
-        // three.remove(gone);
-        // System.out.println(gone + " -> " + three);
+        System.out.println();
+        System.out.println("=== remove(ArrayList<String> names) ===");
+        ContactList three = new ContactList();
+        three.add("Alice");
+        three.add("Bob");
+        three.add("Charlie");
+        ArrayList<String> gone = new ArrayList<String>();
+        gone.add("Bob");
+        gone.add("Fred");
+        three.remove(gone);
+        System.out.println(gone + " -> " + three);
 
-        // System.out.println();
-        // System.out.println("=== get(int index) and size() ===");
-        // ContactList four = new ContactList();
-        // four.add("Alice");
-        // four.add("Bob");
-        // four.add("Charlie");
-        // System.out.println("get(0) -> " + four.get(0));
-        // System.out.println("get(2) -> " + four.get(2));
-        // System.out.println("size() -> " + four.size());
+        System.out.println();
+        System.out.println("=== get(int index) and size() ===");
+        ContactList four = new ContactList();
+        four.add("Alice");
+        four.add("Bob");
+        four.add("Charlie");
+        System.out.println("get(0) -> " + four.get(0));
+        System.out.println("get(2) -> " + four.get(2));
+        System.out.println("size() -> " + four.size());
 
-        // System.out.println();
-        // System.out.println("=== clear() ===");
-        // ContactList five = new ContactList();
-        // five.add("Alice");
-        // five.add("Bob");
-        // five.clear();
-        // System.out.println("after clear -> " + five + ", size() -> " + five.size());
+        System.out.println();
+        System.out.println("=== clear() ===");
+        ContactList five = new ContactList();
+        five.add("Alice");
+        five.add("Bob");
+        five.clear();
+        System.out.println("after clear -> " + five + ", size() -> " + five.size());
     }
 }

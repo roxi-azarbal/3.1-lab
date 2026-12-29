@@ -7,6 +7,7 @@ public class ContactList {
 
     // Read REQ 04
     public ContactList() {
+        contactList = new ArrayList<>();
     }
 
     // Read REQ 05

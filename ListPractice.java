@@ -7,7 +7,7 @@ public class ListPractice {
         ArrayList<Integer> result = new ArrayList<>();
 
         for (int i = 0; i < nums.size(); i++) {
-            if (i < 13 || i > 19) {
+            if (nums.get(i) < 13 || nums.get(i) > 19) {
                 result.add(nums.get(i));
             }
         }
