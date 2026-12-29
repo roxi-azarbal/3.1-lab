@@ -13,7 +13,7 @@ public class ContactList {
     // Read REQ 05
     private int findInsertLocation(String name) { // FIX
         for (int i = 0; i < contactList.size(); i++) {
-            if (contactList.get(i).compareTo(name) < 0) {
+            if (name.compareTo(contactList.get(i)) < 0) {
                 return i;
             }
         }
